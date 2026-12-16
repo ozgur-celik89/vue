@@ -1,10 +1,8 @@
+<script setup>
+import NavBar from './components/NavBar.vue'
+</script>
 <template>
-  <nav>
-    <RouterLink to="/">Hem</RouterLink>
-    <RouterLink to="/fotbollsspelare">Fotbollsspelare</RouterLink>
-    <RouterLink to="/info">info</RouterLink>
-
-  </nav>
+<NavBar />
   <main>
     <RouterView />
   </main>
