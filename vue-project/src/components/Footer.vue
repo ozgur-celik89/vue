@@ -1,17 +1,11 @@
 <template>
-  <footer>
-    <p>2027 Fotbollsspelare</p>
+  <footer class="mt-4 p-4 text-center text-white fw-bold fs-5">
+    <p class="mb-0">2027 Fotbollsspelare</p>
   </footer>
 </template>
 
 <style scoped>
 footer {
-  margin-top: 2rem;
-  padding: 1.5rem;
-  text-align: center;
-  background-color: #0b1938;
-  color: white;
+  background-color: #002471;
 }
-
-
 </style>
