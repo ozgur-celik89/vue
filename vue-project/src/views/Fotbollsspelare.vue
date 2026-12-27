@@ -1,5 +1,7 @@
 <script setup>
 import { ref } from 'vue'
+import PlayerRow from '../components/PlayerRow.vue'
+
 
 const players = ref([])
 
@@ -25,11 +27,7 @@ getPlayers()
           </tr>
         </thead>
         <tbody>
-          <tr v-for="player in players" :key="player._id">
-            <td>{{ player.name }}</td>
-            <td>{{ player.age }}</td>
-            <td>{{ player.isHealthy ? 'Ja' : 'Nej' }}</td>
-          </tr>
+          <PlayerRow v-for="player in players" :key="player._id" :player="player" />
         </tbody>
       </table>
     </div>
