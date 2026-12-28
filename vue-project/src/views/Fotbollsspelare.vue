@@ -1,6 +1,8 @@
 <script setup>
 import { ref } from 'vue'
 import PlayerRow from '../components/PlayerRow.vue'
+import Form from '../components/Form.vue'
+
 
 
 const players = ref([])
@@ -23,6 +25,7 @@ getPlayers()
 <template>
   <div class="container py-4">
     <h1>Fotbollsspelare</h1>
+    <Form @added="getPlayers" />
 
     <div class="table-responsive">
       <table class="table table-striped">
