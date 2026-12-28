@@ -10,6 +10,13 @@ async function getPlayers() {
   players.value = await response.json()
 }
 
+async function deletePlayer(id) {
+  await fetch('https://backend-ramverk.vercel.app/players/' + id, {
+    method: 'DELETE'
+  })
+  getPlayers()
+}         
+
 getPlayers()
 </script>
 
@@ -24,10 +31,11 @@ getPlayers()
             <th>Namn</th>
             <th>Ålder</th>
             <th>Skadefri</th>
+            <th></th>
           </tr>
         </thead>
         <tbody>
-          <PlayerRow v-for="player in players" :key="player._id" :player="player" />
+          <PlayerRow v-for="player in players" :key="player._id" :player="player" @delete="deletePlayer"/>
         </tbody>
       </table>
     </div>
