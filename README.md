@@ -7,3 +7,4 @@ Jag har skapat en SPA i Vue som hämtar data från mitt backend via API. Man kan
 - Skadefri
 
 
+- Länk: https://vue-sooty-iota.vercel.app/
